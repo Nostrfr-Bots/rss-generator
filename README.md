@@ -23,20 +23,36 @@ git remote add origin https://github.com/UTILISATEUR/rss-generator.git
 git push -u origin main
 ```
 
-Depuis un iPhone, sans ordinateur :
+Depuis un iPhone, sans ordinateur (dans Safari) :
 
-1. Dans ce cas, cochez « Add a README file » en créant le dépôt.
-2. Dans Safari, ouvrez le dépôt, puis **Add file › Upload files**, et envoyez `rss-generator.zip`.
-3. Ouvrez **Code › Codespaces › Create codespace on main**.
-4. Dans le terminal, lancez :
+1. Cochez « Add a README file » en créant le dépôt.
+2. **Add file › Upload files** : envoyez `rss-generator.zip` à la racine, sans changer son nom.
+3. **Add file › Create new file** : nommez le fichier `.github/workflows/rss.yml`, collez le texte ci-dessous et validez avec **Commit changes**.
 
-```bash
-unzip -qo rss-generator.zip && rm rss-generator.zip && git add -A && git commit -m "Installation" && git push
+```yaml
+name: Installation
+on: push
+permissions:
+  contents: write
+jobs:
+  installer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          unzip -qo rss-generator.zip -x ".github/*"
+          rm rss-generator.zip
+          git config user.name rss-generator
+          git config user.email actions@users.noreply.github.com
+          git add -A
+          git commit -m "Installation"
+          git push
 ```
 
-5. Supprimez ensuite le codespace depuis <https://github.com/codespaces>.
+4. Attendez la fin de l'exécution dans l'onglet **Actions** : les fichiers sont décompressés dans le dépôt.
+5. Modifiez `.github/workflows/rss.yml` : remplacez tout son contenu par celui du fichier `rss.yml` définitif, et validez.
 
-Le dossier `.github` est masqué sur certains systèmes, mais il est indispensable : vérifiez qu'il figure bien dans le dépôt.
+GitHub interdit à un workflow d'en installer un autre, d'où cette dernière étape manuelle. Le fichier `tests.yml` est facultatif.
 
 ### 3. Activer GitHub Pages
 
