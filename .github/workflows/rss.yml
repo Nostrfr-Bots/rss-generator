@@ -1,17 +1,96 @@
-name: Installation
-on: push
-permissions:
-  contents: write
+name: Flux RSS
+run-name: ${{ inputs.request_id && format('{0} {1}', inputs.action, inputs.request_id) || 'Actualisation planifiée' }}
+
+on:
+  schedule:
+    - cron: "3-58/5 * * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Commande (vide : actualiser les flux à échéance)"
+        type: string
+      payload:
+        description: "Réservé à l'interface"
+        type: string
+      request_id:
+        description: "Réservé à l'interface"
+        type: string
+
+permissions: {}
+
+# Une seule exécution à la fois ; les suivantes attendent leur tour sans être annulées.
+concurrency:
+  group: rss-generator
+  cancel-in-progress: false
+  queue: max
+
 jobs:
-  installer:
+  actualiser:
+    # Les commandes manuelles sont réservées au propriétaire du dépôt.
+    if: >-
+      github.event_name != 'workflow_dispatch' ||
+      (github.actor == github.repository_owner && github.triggering_actor == github.repository_owner)
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    outputs:
+      deploy: ${{ steps.rss.outputs.deploy }}
+      version: ${{ steps.version.outputs.version }}
     steps:
       - uses: actions/checkout@v7
-      - run: |
-          unzip -qo rss-generator.zip -x ".github/*"
-          rm rss-generator.zip
-          git config user.name rss-generator
-          git config user.email actions@users.noreply.github.com
-          git add -A
-          git commit -m "Installation"
-          git push
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install --quiet -r requirements.txt
+      - name: Charger les données
+        run: bash scripts/data.sh load
+      - name: Traiter les flux
+        id: rss
+        env:
+          ACTION: ${{ inputs.action }}
+          PAYLOAD: ${{ inputs.payload }}
+          REQUEST_ID: ${{ inputs.request_id }}
+        run: python -m rssgen
+      - name: Enregistrer les données
+        run: bash scripts/data.sh save
+      - id: version
+        run: echo "version=$(cat public/version.txt)" >> "$GITHUB_OUTPUT"
+      - name: Préparer la mise en ligne
+        if: steps.rss.outputs.deploy == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+          retention-days: 1
+      # GitHub suspend les planifications des dépôts inactifs depuis 60 jours.
+      - name: Maintenir la planification active
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --silent --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/rss.yml/enable"
+
+  publier:
+    needs: actualiser
+    if: needs.actualiser.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5
+      - uses: actions/checkout@v7
+      - name: Noter la version en ligne
+        env:
+          VERSION: ${{ needs.actualiser.outputs.version }}
+        run: bash scripts/data.sh deployed "$VERSION"
