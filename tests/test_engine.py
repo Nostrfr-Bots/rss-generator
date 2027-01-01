@@ -236,16 +236,25 @@ def test_reglages_invalides(engine, web, at, settings):
     assert not engine(at(7, 4)).execute("update", {"id": feed_id, **settings}, "reglage1")["ok"]
 
 
-# --- Premier flux et mise en ligne ---
+# --- Démarrage et mise en ligne ---
 
-def test_premier_flux_tvlibertes(tmp_path, web, at):
-    web["https://tvl.fr/linfo-continue"] = tvl.page()
+def test_demarrage_sans_flux(tmp_path, web, at):
     e = Engine(tmp_path, BASE, now=at(7, 3), fetcher=web)
-    e.run_scheduled(); e.save()
+    assert e.run_scheduled() == []
+    e.save()
+    (tmp_path / "interface").mkdir()
+    assert build_site(tmp_path / "interface", tmp_path, tmp_path / "public", "moi/rss-generator")
+    assert Engine(tmp_path, BASE, now=at(7, 8), fetcher=web).feeds == []
+
+
+def test_articles_affiches_dans_la_page(engine, web, at, tmp_path):
+    web["https://tvl.fr/linfo-continue"] = tvl.page()
+    e = engine(at(7, 3))
+    assert e.execute("preview", {"name": "Carrousel", "url": "https://tvl.fr/linfo-continue"}, "apercu01")["ok"]
+    assert e.execute("create", {"name": "Carrousel", "preview_id": "apercu01"}, "creation")["ok"]
     feed = e.feeds[0]
-    assert (feed["name"], feed["interval"], feed["max_items"], feed["auto"]) == ("tvlibertes", 5, 100, True)
-    assert feed["public_url"] == f"{BASE}/feeds/tvlibertes.xml"
-    assert validate((tmp_path / "feeds/tvlibertes.xml").read_bytes()) == 15 == feed["state"]["count"]
+    assert (feed["interval"], feed["max_items"], feed["auto"]) == (5, 100, True)
+    assert validate((tmp_path / "feeds/carrousel.xml").read_bytes()) == 15 == feed["state"]["count"]
 
 
 def test_mise_en_ligne_seulement_si_necessaire(engine, web, at, tmp_path):
