@@ -27,7 +27,6 @@ DEFAULTS = {"interval": 5, "max_items": 100, "auto": True}
 MAX_INTERVAL = 1440
 MAX_ITEMS = 1000
 RESULT_LIFETIME = timedelta(hours=24)
-FIRST_FEED = {"name": "tvlibertes", "url": "https://tvl.fr/linfo-continue"}
 
 
 class CommandError(Exception):
@@ -92,7 +91,7 @@ class Engine:
         self.now = now or datetime.now(timezone.utc)
         self.fetcher = fetcher or Fetcher()
         config = self.store.read("feeds.json", None)
-        self.feeds = config["feeds"] if config else [self._new_feed(**FIRST_FEED, **DEFAULTS)]
+        self.feeds = config["feeds"] if config else []
         for feed in self.feeds:                        # suit un éventuel renommage du dépôt
             feed["public_url"] = self.public_url(feed["slug"])
 
