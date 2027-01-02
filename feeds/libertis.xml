@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Libertis</title>
+    <link>https://libertis.net/articles</link>
+    <description>Flux RSS de la page https://libertis.net/articles</description>
+    <lastBuildDate>Wed, 30 Dec 2026 01:46:43 +0000</lastBuildDate>
+    <generator>rss-generator</generator>
+    <ttl>20</ttl>
+    <atom:link href="https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SpaceX : l'Amérique revient sur Terre, l'Europe y reste</title>
+      <link>https://libertis.net/articles/z43bxdpp/fr/spacex-l-amerique-revient-sur-terre-l-europe-y-reste</link>
+      <guid isPermaLink="true">https://libertis.net/articles/z43bxdpp/fr/spacex-l-amerique-revient-sur-terre-l-europe-y-reste</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>SpaceX: America returns to Earth, Europe stays behind</title>
+      <link>https://libertis.net/articles/z43bxdpp/en/spacex-america-returns-to-earth-europe-stays-behind</link>
+      <guid isPermaLink="true">https://libertis.net/articles/z43bxdpp/en/spacex-america-returns-to-earth-europe-stays-behind</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>The socialist conquest of Europe, Part I: Individual conditioning</title>
+      <link>https://libertis.net/articles/tgumhknr/en/the-socialist-conquest-of-europe-part-i-individual-conditioning</link>
+      <guid isPermaLink="true">https://libertis.net/articles/tgumhknr/en/the-socialist-conquest-of-europe-part-i-individual-conditioning</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Brussels is paying NGOs to lobby… Brussels</title>
+      <link>https://libertis.net/articles/d2tsa76t/en/brussels-is-paying-ngos-to-lobby-brussels</link>
+      <guid isPermaLink="true">https://libertis.net/articles/d2tsa76t/en/brussels-is-paying-ngos-to-lobby-brussels</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Bruxelles paie des ONG pour faire du lobbying... auprès de Bruxelles</title>
+      <link>https://libertis.net/articles/d2tsa76t/fr/bruxelles-paie-des-ong-pour-faire-du-lobbying-aupres-de-bruxelles</link>
+      <guid isPermaLink="true">https://libertis.net/articles/d2tsa76t/fr/bruxelles-paie-des-ong-pour-faire-du-lobbying-aupres-de-bruxelles</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>L'euro numérique : une monnaie pour la loi, pas pour le marché</title>
+      <link>https://libertis.net/articles/6vtd9de4/fr/l-euro-numerique-une-monnaie-pour-la-loi-pas-pour-le-marche</link>
+      <guid isPermaLink="true">https://libertis.net/articles/6vtd9de4/fr/l-euro-numerique-une-monnaie-pour-la-loi-pas-pour-le-marche</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Stolen tax data: the French state exposed by its own security failures</title>
+      <link>https://libertis.net/articles/tpywfe5p/en/stolen-tax-data-the-french-state-exposed-by-its-own-security-failures</link>
+      <guid isPermaLink="true">https://libertis.net/articles/tpywfe5p/en/stolen-tax-data-the-french-state-exposed-by-its-own-security-failures</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Données fiscales volées : l'État français rattrapé par ses failles</title>
+      <link>https://libertis.net/articles/tpywfe5p/fr/donnees-fiscales-volees-l-etat-francais-rattrape-par-ses-failles</link>
+      <guid isPermaLink="true">https://libertis.net/articles/tpywfe5p/fr/donnees-fiscales-volees-l-etat-francais-rattrape-par-ses-failles</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>L'État n'a pas à gouverner nos fantasmes</title>
+      <link>https://libertis.net/articles/t3ss54f7/fr/l-etat-n-a-pas-a-gouverner-nos-fantasmes</link>
+      <guid isPermaLink="true">https://libertis.net/articles/t3ss54f7/fr/l-etat-n-a-pas-a-gouverner-nos-fantasmes</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Did humanity really lose more than it gained from industrialization?</title>
+      <link>https://libertis.net/articles/7pch3ah4/en/did-humanity-really-lose-more-than-it-gained-from-industrialization</link>
+      <guid isPermaLink="true">https://libertis.net/articles/7pch3ah4/en/did-humanity-really-lose-more-than-it-gained-from-industrialization</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Industrialisierung: Fluch oder Segen für die Menschheit?</title>
+      <link>https://libertis.net/articles/7pch3ah4/de/industrialisierung-fluch-oder-segen-fur-die-menschheit</link>
+      <guid isPermaLink="true">https://libertis.net/articles/7pch3ah4/de/industrialisierung-fluch-oder-segen-fur-die-menschheit</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>L'humanité a-t-elle vraiment plus perdu que gagné avec l'industrialisation?</title>
+      <link>https://libertis.net/articles/7pch3ah4/fr/l-humanite-a-t-elle-vraiment-plus-perdu-que-gagne-avec-l-industrialisation</link>
+      <guid isPermaLink="true">https://libertis.net/articles/7pch3ah4/fr/l-humanite-a-t-elle-vraiment-plus-perdu-que-gagne-avec-l-industrialisation</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Bitcoin : le canot de sauvetage que certains hésitent encore à prendre</title>
+      <link>https://libertis.net/articles/dnbsp764/fr/bitcoin-le-canot-de-sauvetage-que-certains-hesitent-encore-a-prendre</link>
+      <guid isPermaLink="true">https://libertis.net/articles/dnbsp764/fr/bitcoin-le-canot-de-sauvetage-que-certains-hesitent-encore-a-prendre</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Oyez, oyez : le Royaume-Uni veut interdire les arbalètes</title>
+      <link>https://libertis.net/articles/95pj32gf/fr/oyez-oyez-le-royaume-uni-veut-interdire-les-arbaletes</link>
+      <guid isPermaLink="true">https://libertis.net/articles/95pj32gf/fr/oyez-oyez-le-royaume-uni-veut-interdire-les-arbaletes</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Ne vous souciez pas des écarts de salaire</title>
+      <link>https://libertis.net/articles/euft264c/fr/ne-vous-souciez-pas-des-ecarts-de-salaire</link>
+      <guid isPermaLink="true">https://libertis.net/articles/euft264c/fr/ne-vous-souciez-pas-des-ecarts-de-salaire</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>The trap of good intentions: three France Unbowed measures that could make the French poorer</title>
+      <link>https://libertis.net/articles/bjffv635/en/the-trap-of-good-intentions-three-france-unbowed-measures-that-could-make-the-french-poorer</link>
+      <guid isPermaLink="true">https://libertis.net/articles/bjffv635/en/the-trap-of-good-intentions-three-france-unbowed-measures-that-could-make-the-french-poorer</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Le piège des bonnes intentions : les trois mesures de LFI qui pourraient appauvrir les Français</title>
+      <link>https://libertis.net/articles/bjffv635/fr/le-piege-des-bonnes-intentions-les-trois-mesures-de-lfi-qui-pourraient-appauvrir-les-francais</link>
+      <guid isPermaLink="true">https://libertis.net/articles/bjffv635/fr/le-piege-des-bonnes-intentions-les-trois-mesures-de-lfi-qui-pourraient-appauvrir-les-francais</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Des réseaux de fraude internationaux coûtent 230 millions d'euros de recettes fiscales à l'Europe</title>
+      <link>https://libertis.net/articles/d3m5f5z7/fr/des-reseaux-de-fraude-internationaux-coutent-230-millions-d-euros-de-recettes-fiscales-a-l-europe</link>
+      <guid isPermaLink="true">https://libertis.net/articles/d3m5f5z7/fr/des-reseaux-de-fraude-internationaux-coutent-230-millions-d-euros-de-recettes-fiscales-a-l-europe</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>International fraud networks cost Europe €230 million in tax revenue</title>
+      <link>https://libertis.net/articles/d3m5f5z7/en/international-fraud-networks-cost-europe-230-million-in-tax-revenue</link>
+      <guid isPermaLink="true">https://libertis.net/articles/d3m5f5z7/en/international-fraud-networks-cost-europe-230-million-in-tax-revenue</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Nickel, palme, douanes : ce que l'accord UE-Indonésie change vraiment</title>
+      <link>https://libertis.net/articles/cvfej9sn/fr/nickel-palme-douanes-ce-que-l-accord-ue-indonesie-change-vraiment</link>
+      <guid isPermaLink="true">https://libertis.net/articles/cvfej9sn/fr/nickel-palme-douanes-ce-que-l-accord-ue-indonesie-change-vraiment</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>L'illettrisme économique de l'impôt sur la fortune</title>
+      <link>https://libertis.net/articles/8q2t5pkd/fr/l-illettrisme-economique-de-l-impot-sur-la-fortune</link>
+      <guid isPermaLink="true">https://libertis.net/articles/8q2t5pkd/fr/l-illettrisme-economique-de-l-impot-sur-la-fortune</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Bruxelles bascule-t-elle dans la paralysie ?</title>
+      <link>https://libertis.net/articles/nchu9x2w/fr/bruxelles-bascule-t-elle-dans-la-paralysie</link>
+      <guid isPermaLink="true">https://libertis.net/articles/nchu9x2w/fr/bruxelles-bascule-t-elle-dans-la-paralysie</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Spain turns right: what changes for taxes, housing and immigration</title>
+      <link>https://libertis.net/articles/jt87xa8e/en/spain-turns-right-what-changes-for-taxes-housing-and-immigration</link>
+      <guid isPermaLink="true">https://libertis.net/articles/jt87xa8e/en/spain-turns-right-what-changes-for-taxes-housing-and-immigration</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>L'Espagne vire à droite : ce qui change pour les impôts, le logement et l'immigration</title>
+      <link>https://libertis.net/articles/jt87xa8e/fr/l-espagne-vire-a-droite-ce-qui-change-pour-les-impots-le-logement-et-l-immigration</link>
+      <guid isPermaLink="true">https://libertis.net/articles/jt87xa8e/fr/l-espagne-vire-a-droite-ce-qui-change-pour-les-impots-le-logement-et-l-immigration</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Polish president vetoes online content-blocking bill for a second time</title>
+      <link>https://libertis.net/articles/hbqq325z/en/polish-president-vetoes-online-content-blocking-bill-for-a-second-time</link>
+      <guid isPermaLink="true">https://libertis.net/articles/hbqq325z/en/polish-president-vetoes-online-content-blocking-bill-for-a-second-time</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+  </channel>
+</rss>

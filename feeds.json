@@ -1,0 +1,48 @@
+{
+ "feeds": [
+  {
+   "id": "bfae795cace0",
+   "name": "Libertis",
+   "slug": "libertis",
+   "url": "https://libertis.net/articles",
+   "interval": 20,
+   "max_items": 25,
+   "auto": true,
+   "public_url": "https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml",
+   "state": {
+    "source": "page",
+    "native_url": "",
+    "count": 25,
+    "last_slot": "2027-01-02T15:43:00+00:00",
+    "next": "2027-01-02T16:03:00+00:00",
+    "last_success": "2027-01-02T15:55:13+00:00",
+    "last_run": "2027-01-02T15:55:13+00:00",
+    "last_result": "succès",
+    "error": null,
+    "changed_at": "2026-12-30T01:46:43+00:00"
+   }
+  },
+  {
+   "id": "ee017d3df1e6",
+   "name": "Ifrap",
+   "slug": "ifrap",
+   "url": "https://www.ifrap.org/toutes-nos-analyses",
+   "interval": 20,
+   "max_items": 25,
+   "auto": true,
+   "public_url": "https://nostrfr-bots.github.io/rss-generator/feeds/ifrap.xml",
+   "state": {
+    "source": "page",
+    "native_url": "",
+    "count": 20,
+    "last_slot": "2027-01-02T15:43:00+00:00",
+    "next": "2027-01-02T16:03:00+00:00",
+    "last_success": "2027-01-02T15:55:13+00:00",
+    "last_run": "2027-01-02T15:55:13+00:00",
+    "last_result": "succès",
+    "error": null,
+    "changed_at": "2026-12-30T11:30:17+00:00"
+   }
+  }
+ ]
+}
